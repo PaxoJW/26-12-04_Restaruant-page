@@ -1,0 +1,18 @@
+/*!********************************!*\
+  !*** css ./src/home-style.css ***!
+  \********************************/
+.home-page p {
+    background-color: rgb(131, 33, 33);
+}
+/*!********************************!*\
+  !*** css ./src/menu-style.css ***!
+  \********************************/
+.menu-page p {
+    background-color: red;
+}
+/*!*********************************!*\
+  !*** css ./src/about-style.css ***!
+  \*********************************/
+.about-page p {
+    background-color: aqua;
+}
